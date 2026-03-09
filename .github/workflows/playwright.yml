@@ -43,10 +43,6 @@ jobs:
           path: playwright-report/
           retention-days: 30
 
-      - name: Generate JUnit Report
-        if: always()
-        run: npx playwright show-report playwright-report/
-
   e2e:
     timeout-minutes: 60
     runs-on: ubuntu-latest
